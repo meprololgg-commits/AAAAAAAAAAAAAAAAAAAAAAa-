@@ -141,7 +141,7 @@ RunService.RenderStepped:Connect(function()
 
 					Head.Massless = true
 					Head.Size = Vector3.new(_G.HeadSize, _G.HeadSize, _G.HeadSize)
-					Head.Transparency = 0.5
+					Head.Transparency = 0
 					Head.Material = Enum.Material.Neon
 					Head.CanCollide = false
 					RootPart.Massless = false
